@@ -1,0 +1,56 @@
+
+{
+  "agents": [
+    "opencode",
+    "claude-code",
+    "codex"
+  ],
+  "skillGroups": [
+    {
+      "name": "vercel",
+      "source": "https://github.com/vercel-labs/agent-skills",
+      "skills": [
+        "vercel-react-best-practices",
+        "vercel-composition-patterns",
+        "web-design-guidelines",
+        "deploy-to-vercel"
+      ]
+    },
+    {
+      "name": "anthropic",
+      "source": "https://github.com/anthropics/skills",
+      "skills": [
+        "frontend-design"
+      ]
+    },
+    {
+      "name": "shadcn",
+      "source": "https://github.com/shadcn-ui/ui",
+      "skills": [
+        "shadcn"
+      ]
+    },
+    {
+      "name": "clerk",
+      "source": "https://github.com/clerk/skills",
+      "skills": [
+        "clerk",
+        "clerk-setup",
+        "clerk-nextjs-patterns",
+        "clerk-custom-ui",
+        "clerk-backend-api"
+      ]
+    }
+  ],
+  "prisma": {
+    "version": 8,
+    "ormInitCommand": "npx prisma@latest orm init --yes --target postgres --authoring psl",
+    "skillsInitCommand": "npx prisma@latest init"
+  },
+  "excludedGroups": [
+    "git",
+    "ci-cd",
+    "monitoring",
+    "observability"
+  ]
+}
